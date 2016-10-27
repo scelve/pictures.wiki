@@ -2,7 +2,7 @@ __Zsh__ - a very powerful advanced shell significantly increases your efficiency
 
 ## Zsh and iTerm2
 
-We will use zsh in combination with iTerm2, as well as setup zsh completions using homebrew.
+We will use zsh in combination with [iTerm2](http://iterm2.com/features.html), as well as setup zsh completions using homebrew.
 
 ```bash
 brew update

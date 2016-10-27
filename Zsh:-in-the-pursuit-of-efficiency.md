@@ -32,7 +32,7 @@ git clone https://github.com/CyberLight/agnoster.zsh-theme
 ```
 
 Import Solarized Dark.itermcolors from previously downloaded archive.
-iTerm2 menu -> Preferences -> Profiles -> Colors -> Color Presets -> Import
+*iTerm2 menu -> Preferences -> Profiles -> Colors -> Color Presets -> Import*
 
 <img src="https://raw.githubusercontent.com/scelve/pictures/master/zsh/in_the_pursuit_of_efficiency/iterm_profiles_colors.png" width="600">
 
@@ -42,12 +42,12 @@ After import it should appear in list of presets:
 
 #### Install fonts
 
-Some themes, like "agnoster" in our case need to install additional fonts. Run next script to do this:
+Some themes, like "agnoster" in our case, need to install additional fonts. Run next script to do this:
 
 ```bash
 git clone https://github.com/powerline/fonts.git
 cd fonts
-# next adresses could change. If so please check https://github.com/CyberLight/agnoster.zsh-theme
+# next addresses could change. If so please check https://github.com/CyberLight/agnoster.zsh-theme
 mkdir -p others
 
 fonts=('https://gist.github.com/qrush/1595572/raw/6c453ddc959b93895ffbf4fd904e2ba60256c904/Inconsolata-dz-Powerline.otf' \
@@ -62,10 +62,8 @@ done
 ./install.sh
 ```
 
-On error You can check https://github.com/CyberLight/agnoster.zsh-theme for possible changes.
-
 Change Font in iTerm2:
-iTerm2 menu -> Preferences -> Profiles -> Text -> Change Font (for Regular font and for Non-ASCII)
+*iTerm2 menu -> Preferences -> Profiles -> Text -> Change Font (for Regular font and for Non-ASCII)*
 
 <img src="https://raw.githubusercontent.com/scelve/pictures/master/zsh/in_the_pursuit_of_efficiency/iterm_profiles_text.png" width="600">
 

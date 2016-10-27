@@ -1,11 +1,8 @@
-__Zsh__ - a very powerful advanced shell significantly increases your efficiency as its exploration. It is a constructor,
- the possibility of which can expand and modify to fit your needs with 
-the help of plug-ins. There are even specialized frameworks for these 
-purposes: Prezto or Oh My Zsh. We'll use one of them as well as see some
- interesting possibilities with examples.
+__Zsh__ - a very powerful advanced shell significantly increases your efficiency as its exploration.
 
-## Setup
-We will use zsh in combination with iTerm2, as well as setup zsh completions using homebrew
+## Zsh and iTerm2
+
+We will use zsh in combination with iTerm2, as well as setup zsh completions using homebrew.
 
 ```bash
 brew update
@@ -18,13 +15,17 @@ echo "/usr/local/bin/zsh" | sudo tee -a /etc/shells
 chsh -s /usr/local/bin/zsh
 ```
 
-Now let's customize our zsh using framework Oh My Zsh.
+## Oh My Zsh
+
+Now let's setup framework "Oh My Zsh". It includes a lot of plugins and themes, allowing customize to suit every taste. 
 
 ```bash
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
 ```
 
-For iTerm2 You need to download Solarized Dark
+### Choose theme
+
+We will use "agnoster" theme as example. For iTerm2 You need to download Solarized Dark:
 
 ```bash
 git clone https://github.com/CyberLight/agnoster.zsh-theme
@@ -39,7 +40,9 @@ After import it should appear in list of presets:
 
 <img src="https://raw.githubusercontent.com/scelve/pictures/master/zsh/in_the_pursuit_of_efficiency/iterm_profiles_colors_presets.png" width="200">
 
-Also You need to install additional fonts like described here: https://github.com/CyberLight/agnoster.zsh-theme
+#### Install fonts
+
+Some themes, like "agnoster" in our case need to install additional fonts. Run next script to do this:
 
 ```bash
 git clone https://github.com/powerline/fonts.git
@@ -59,17 +62,22 @@ done
 ./install.sh
 ```
 
+On error You can check https://github.com/CyberLight/agnoster.zsh-theme for possible changes.
+
+Change Font in iTerm2:
 iTerm2 menu -> Preferences -> Profiles -> Text -> Change Font (for Regular font and for Non-ASCII)
 
 <img src="https://raw.githubusercontent.com/scelve/pictures/master/zsh/in_the_pursuit_of_efficiency/iterm_profiles_text.png" width="600">
 
-Now we need to turn on this theme and needed plugins in ~/.zshrc
+#### Set theme and plugins
+
+Update your ~/.zshrc with:
 
 ```bash
 ZSH_THEME="agnoster"
 plugins=(git colored-man-pages colorize virtualenv pip python brew osx zsh-syntax-highlighting)
 ```
 
-In result You should get something like this:
+Your current console should look like:
 
 <img src="https://raw.githubusercontent.com/scelve/pictures/master/zsh/in_the_pursuit_of_efficiency/iterm_zsh_agnoster.png" width="600">

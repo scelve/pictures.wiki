@@ -32,6 +32,7 @@ git clone https://github.com/CyberLight/agnoster.zsh-theme
 ```
 
 Import Solarized Dark.itermcolors from previously downloaded archive.
+
 *iTerm2 menu -> Preferences -> Profiles -> Colors -> Color Presets -> Import*
 
 <img src="https://raw.githubusercontent.com/scelve/pictures/master/zsh/in_the_pursuit_of_efficiency/iterm_profiles_colors.png" width="600">
@@ -63,6 +64,7 @@ done
 ```
 
 Change Font in iTerm2:
+
 *iTerm2 menu -> Preferences -> Profiles -> Text -> Change Font (for Regular font and for Non-ASCII)*
 
 <img src="https://raw.githubusercontent.com/scelve/pictures/master/zsh/in_the_pursuit_of_efficiency/iterm_profiles_text.png" width="600">

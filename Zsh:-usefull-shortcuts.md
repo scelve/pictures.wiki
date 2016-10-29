@@ -126,30 +126,9 @@
     <td>
       Delete the word after the cursor
     </td>
-    <td>
-      ...
-    </td>
   </tr>
   <tr>
-    <td>
-      CTRL + R
-    </td>
-    <td>
-      Search history
-    </td>
-    <td>
-      ...
-    </td>
-  </tr>
-  <tr>
-    <td>
-      CTRL + G
-    </td>
-    <td>
-      Escape from search mode
-    </td>
-    <td>
-      ...
+    <td colspan="4">[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_word_backward_undo.gif|alt=example]]
     </td>
   </tr>
   <tr>
@@ -160,7 +139,25 @@
       Undo the last change
     </td>
     <td>
-      ...
+      See examples above
+    </td>
+  </tr>
+  <tr>
+    <td>
+      CTRL + R
+    </td>
+    <td>
+      Search history
+    </td>
+    <td>
+      CTRL + G
+    </td>
+    <td>
+      Escape from search mode
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4">[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_search_escape.gif|alt=example]]
     </td>
   </tr>
 </table>

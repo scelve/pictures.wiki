@@ -139,7 +139,7 @@
     <td>
       Undo the last change
     </td>
-    <td collspan="2">
+    <td colspan="2">
       See examples above
     </td>
   </tr>

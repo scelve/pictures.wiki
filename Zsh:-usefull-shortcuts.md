@@ -15,16 +15,16 @@
   </tr>
   <tr>
     <td>
-      CTRL + A
-    </td>
-    <td>
-      Move to the beginning of the line
-    </td>
-    <td>
       CTRL + E
     </td>
     <td>
       Move to the end of the line
+    </td>
+    <td>
+      CTRL + A
+    </td>
+    <td>
+      Move to the beginning of the line
     </td>
   </tr>
   <tr>
@@ -34,16 +34,35 @@
   </tr>
   <tr>
     <td>
-      ALT  + B
+      CTRL + F
     </td>
     <td>
-      Move one word backward
+      Move one symbol forward
     </td>
+    <td>
+      CTRL + B
+    </td>
+    <td>
+      Move one symbol backward
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4">
+[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_forward_backward.gif|alt=example]]
+    </td>
+  </tr>
+  <tr>
+    <td>
     <td>
       ALT  + F
     </td>
     <td>
       Move one word forward
+    </td>
+      ALT  + B
+    </td>
+    <td>
+      Move one word backward
     </td>
   </tr>
   <tr>

@@ -75,10 +75,10 @@
       CTRL + U
     </td>
     <td>
-      If you're using the zsh, this will clear the entire line
+      Clear the entire line
     </td>
-    <td>
-      ...
+    <td colspan="2">
+[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_string_undo.gif|alt=example]]
     </td>
   </tr>
   <tr>

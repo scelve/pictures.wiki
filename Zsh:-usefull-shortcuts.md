@@ -40,18 +40,15 @@
       Move one word backward
     </td>
     <td>
-      ...
-    </td>
-  </tr>
-  <tr>
-    <td>
       ALT  + F
     </td>
     <td>
       Move one word forward
     </td>
-    <td>
-      ...
+  </tr>
+  <tr>
+    <td colspan="4">
+[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_forward_backward_word.gif?raw=true|alt=example]]
     </td>
   </tr>
   <tr>

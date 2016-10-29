@@ -53,12 +53,12 @@
   </tr>
   <tr>
     <td>
-    <td>
       ALT  + F
     </td>
     <td>
       Move one word forward
     </td>
+    <td>
       ALT  + B
     </td>
     <td>

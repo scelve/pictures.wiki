@@ -72,9 +72,7 @@
     <td>
       Clear the characters on the line after the current cursor position
     </td>
-    <td>
-      <img src="https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_string_forward_undo.gif>
- [[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_string_forward_undo.gif|alt=octocat]]
+    <td>[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_string_forward_undo.gif|alt=octocat]]
     </td>
   </tr>
   <tr>

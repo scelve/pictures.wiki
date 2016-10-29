@@ -7,6 +7,7 @@
       Action
     </td>
     <td>
+      Example
     </td>
   </tr>
   <tr>
@@ -17,6 +18,7 @@
       Move to the beginning of the line
     </td>
     <td>
+      ...
     </td>
   </tr>
   <tr>
@@ -27,7 +29,7 @@
       Move to the end of the line
     </td>
     <td>
-
+      ...
     </td>
   </tr>
   <tr>
@@ -38,7 +40,7 @@
       Move one word backward
     </td>
     <td>
-      
+      ...
     </td>
   </tr>
   <tr>

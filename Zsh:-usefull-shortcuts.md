@@ -28,7 +28,7 @@
     </td>
   </tr>
   <tr>
-    <td>
+    <td colspan="4">
 [[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_string_forward_undo.gif|alt=octocat]]
     </td>
   </tr>

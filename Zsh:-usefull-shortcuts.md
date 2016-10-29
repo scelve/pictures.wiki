@@ -90,6 +90,8 @@
     <td>
       Clear the characters on the line after the current cursor position
     </td>
+  </tr>
+  <tr>
     <td>[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_string_forward_undo.gif|alt=example]]
     </td>
   </tr>
@@ -102,7 +104,7 @@
     </td>
   </tr>
   <tr>
-    <td>[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_word_forward_undo.gif|alt=example]]
+    <td colspan="4">[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_word_forward_undo.gif|alt=example]]
     </td>
   </tr>
   <tr>

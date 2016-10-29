@@ -51,96 +51,105 @@
       Move one word forward
     </td>
     <td>
-
+      ...
     </td>
   </tr>
   <tr>
     <td>
-
+      CTRL + U
     </td>
     <td>
-
+      If you're using the zsh, this will clear the entire line
     </td>
     <td>
-
+      ...
     </td>
   </tr>
   <tr>
     <td>
-
+      CTRL + K
     </td>
     <td>
-
+      Clear the characters on the line after the current cursor position
     </td>
     <td>
-
+      ...
     </td>
   </tr>
   <tr>
     <td>
-
+      ESC + [backspace]
     </td>
     <td>
-
+      Delete the word in front of the cursor
     </td>
     <td>
-
+      ...
     </td>
   </tr>
   <tr>
     <td>
-
+      CTRL + W
     </td>
     <td>
-
+      Delete the word in front of the cursor
     </td>
     <td>
-
+      ...
     </td>
   </tr>
   <tr>
     <td>
-
+      ALT + D
     </td>
     <td>
-
+      Delete the word after the cursor
     </td>
     <td>
-
+      ...
     </td>
   </tr>
   <tr>
     <td>
-
+      CTRL + R
     </td>
     <td>
-
+      Search history
     </td>
     <td>
-
+      ...
     </td>
   </tr>
   <tr>
     <td>
-
+      CTRL + G
     </td>
     <td>
-
+      Escape from search mode
     </td>
     <td>
-
+      ...
     </td>
   </tr>
+  <tr>
+    <td>
+      CTRL + _
+    </td>
+    <td>
+      Undo the last change
+    </td>
+    <td>
+      ...
+    </td>
+  </tr>
+</table>
 
 
 
 
 
-CTRL + U		If you're using the zsh, this will clear the entire line
-CTRL + K		Clear the characters on the line after the current cursor position
-ESC + [backspace]	Delete the word in front of the cursor
-CTRL + W		Delete the word in front of the cursor
-ALT + D			Delete the word after the cursor
-CTRL + R		Search history
-CTRL + G		Escape from search mode
-CTRL + _		Undo the last change
+
+
+
+
+

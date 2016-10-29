@@ -29,7 +29,7 @@
   </tr>
   <tr>
     <td colspan="4">
-[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_string_forward_undo.gif|alt=octocat]]
+[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_end_start.gif|alt=example]]
     </td>
   </tr>
   <tr>

@@ -18,18 +18,13 @@
       Move to the beginning of the line
     </td>
     <td>
-      ...
-    </td>
-  </tr>
-  <tr>
-    <td>
       CTRL + E
     </td>
     <td>
       Move to the end of the line
     </td>
     <td>
-      ...
+[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_string_forward_undo.gif|alt=octocat]]
     </td>
   </tr>
   <tr>

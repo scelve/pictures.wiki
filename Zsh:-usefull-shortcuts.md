@@ -163,12 +163,5 @@
   </tr>
 </table>
 
-
-
-
-
-
-
-
-
-
+If You want to find other bindings just do:
+[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_bindkey.jpg|alt=bindings]]

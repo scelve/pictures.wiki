@@ -105,7 +105,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="4">[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_word_forward_undo.gif|alt=example]]
+    <td colspan="4">[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_word_backward_undo.gif|alt=example]]
     </td>
   </tr>
   <tr>
@@ -129,7 +129,7 @@
     </td>
   </tr>
   <tr>
-    <td colspan="4">[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_word_backward_undo.gif|alt=example]]
+    <td colspan="4">[[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_word_forward_undo.gif|alt=example]]
     </td>
   </tr>
   <tr>

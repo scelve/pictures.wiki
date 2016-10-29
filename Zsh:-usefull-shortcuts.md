@@ -1,4 +1,5 @@
 <table>
+  <col width="150"><col width="300"><col width="150"><col width="300">
   <tr>
     <td>
       Shortcut

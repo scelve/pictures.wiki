@@ -7,7 +7,10 @@
       Action
     </td>
     <td>
-      Example
+      Shortcut
+    </td>
+    <td>
+      Action
     </td>
   </tr>
   <tr>
@@ -23,6 +26,8 @@
     <td>
       Move to the end of the line
     </td>
+  </tr>
+  <tr>
     <td>
 [[https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_string_forward_undo.gif|alt=octocat]]
     </td>

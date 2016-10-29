@@ -18,7 +18,7 @@
       Move to the beginning of the line
     </td>
     <td>
-      ...
+      <video src="https://github.com/scelve/pictures/blob/master/zsh/usefull_shortcuts/zsh_delete_string_forward_undo.mov" width="320" height="200" controls preload></video>
     </td>
   </tr>
   <tr>

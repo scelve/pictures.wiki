@@ -75,7 +75,7 @@
     <td>
       CTRL + U
     </td>
-    <td>
+    <td colspan="3">
       Clear the entire line
     </td>
   </tr>
@@ -88,7 +88,7 @@
     <td>
       CTRL + K
     </td>
-    <td>
+    <td colspan="3">
       Clear the characters on the line after the current cursor position
     </td>
   </tr>
@@ -100,7 +100,7 @@
     <td>
       ESC + [backspace]
     </td>
-    <td>
+    <td colspan="3">
       Delete the word in front of the cursor
     </td>
   </tr>
@@ -112,7 +112,7 @@
     <td>
       CTRL + W
     </td>
-    <td>
+    <td colspan="3">
       Delete the word in front of the cursor
     </td>
   </tr>
@@ -124,7 +124,7 @@
     <td>
       ALT + D
     </td>
-    <td>
+    <td colspan="3">
       Delete the word after the cursor
     </td>
   </tr>
